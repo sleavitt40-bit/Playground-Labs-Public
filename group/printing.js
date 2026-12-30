@@ -5,6 +5,8 @@ function sessionPrintBlocks(format){
  ids.forEach((id,i)=>{
   const a=get(id),v=selectedAdapt(a),materials=v?v.materials:a.equipment;
   blocks.push({style:'heading',text:(i+1)+'. '+a.title+' | '+a.time+' min'+(v?' | '+v.title:'')},{style:'body',text:'Materials: '+(materials==='None'?'No equipment':materials)});
+  if(unavailableAdventure(a)){blocks.push({style:'body',text:'Coming soon. This saved planning entry is preserved; choose an available activity before facilitating.'});return;}
+  if(strandedReadiness(a))blocks.push({style:'body',text:'Ready to play'});
   if(a.attribution)blocks.push({style:'body',text:a.attribution});
   if(a.review)blocks.push({style:'body',text:'Check local program approval before use.'});
   if(full){
