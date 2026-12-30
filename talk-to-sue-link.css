@@ -1,0 +1,15 @@
+/* Isolated contact-panel styling; no existing application rules changed. */
+.pl-contact-preview{box-sizing:border-box;text-align:left;margin:1.5rem auto .5rem;padding:1rem;max-width:44rem;width:100%;background:#fff9ed;border:2px solid #28584f;border-radius:16px;color:#25243a;font:16px/1.5 system-ui,sans-serif}
+.pl-contact-preview h2{font:700 1.25rem/1.3 system-ui,sans-serif;color:#214b43;margin:0 0 .4rem}
+.pl-contact-preview p{margin:.4rem 0 .7rem;color:#25243a}
+.pl-contact-preview .pl-contact-preview-link{display:inline-flex;gap:.35em;align-items:center;flex-wrap:wrap;min-height:44px;padding:.4em .8em;box-sizing:border-box;background:#214b43;border-radius:9px;color:#fff;text-decoration:underline;text-underline-offset:.2em;font-weight:650}
+.pl-contact-preview .pl-contact-preview-link:focus-visible{outline:3px solid #9a4818;outline-offset:3px}
+.pl-contact-preview-note{font-size:.85em;font-weight:400}
+@media print{.pl-contact-preview{display:none!important}}
+
+/* Hub access and native creator disclosure. */
+.pl-contact-top{gap:.3em;flex-wrap:wrap}
+.pl-contact-top-note{font-size:.85em;font-weight:400}
+.pl-creator-details{margin:.75rem 0}
+.pl-creator-details summary{cursor:pointer;color:var(--green,#214b43);font-weight:700;text-decoration:underline;text-underline-offset:.2em;min-height:44px;align-content:center;line-height:1.4}
+.pl-creator-details summary:focus-visible,.pl-contact-top:focus-visible{outline:3px solid #9a4818;outline-offset:3px}
