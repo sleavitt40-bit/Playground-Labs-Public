@@ -849,7 +849,7 @@ const activities=[
       "Introduce a weather change and revise the list."
     ],
     "adapt": [
-      "Use the Stranded section for randomized supplies; allow written votes."
+      "Randomize a short list of fictional supplies on paper; allow written votes."
     ],
     "debrief": [
       "How did different priorities affect your choices?"
@@ -866,7 +866,7 @@ const activities=[
         "Optional: paper to make a shared list"
       ],
       "setup": "Seat participants in small groups. Read the same supply choices to everyone before asking them to pick five.",
-      "alternative": "Read the fictional supply choices aloud, or use the Stranded section if available.",
+      "alternative": "Read the fictional supply choices aloud or offer a written list.",
       "check": false
     }
   },
