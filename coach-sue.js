@@ -10,13 +10,13 @@
   let opener, mode, step = 0;
   const tour = [
     ['Welcome to Playground Labs', 'A free collection of playful activities for families, facilitators, educators and anyone curious about play. Start anywhere, or let me help you find something.'],
-    ['Choose what fits your day', 'The playgrounds are organized by what you want to do: explore improv and Stranded adventures, build or lead group sessions, find activities for regulation and energy, or play together as a family.'],
+    ['Choose what fits your day', 'The playgrounds are organized by what you want to do: explore improv games and themed activities, build or lead group sessions, find activities for regulation and energy, or play together as a family.'],
     ['Open a playground', 'Choose a card and open its app. Each has its own activities and tools. You can return to this hub whenever you want to try something different.'],
     ['Make it your own', 'Adapt an activity to the people, space, time and energy you have. Invite participation, never demand it. Sue’s Tips & Twists offer small ways to change things up.'],
     ['Ready to play?', 'Play for connection, learning, creativity or just because it’s fun. There’s more than one way to play. You can return to this tour whenever you like.']
   ];
   const choices = [
-    {id:'improv',label:'Play, laugh or explore a Stranded adventure',name:'Improv & Stranded',tip:'Start with a familiar warm-up. Try a seated, silent or observer role if that fits the group.'},
+    {id:'improv',label:'Play, laugh or explore an improv activity',name:'Improv Playground',tip:'Start with a familiar warm-up. Try a seated, silent or observer role if that fits the group.'},
     {id:'group',label:'Find activities or build a group session',name:'Group Playground',tip:'Plan for flexibility. A quieter or shorter activity can still be a good session.'},
     {id:'regulation',label:'Find a quiet activity or a movement break',name:'Regulation Playground',tip:'Choose a comfortable pace. It is fine to stop, change an activity or simply take a break.'},
     {id:'family',label:'Find something playful to do together at home or on a visit',name:'Family Playground',tip:'Choose together, keep it low pressure and let everyone participate in their own way.'}
